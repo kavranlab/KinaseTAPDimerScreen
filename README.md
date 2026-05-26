@@ -1,6 +1,6 @@
 # Script & Data Availability
 
-All scripts used to identify trans-autophosphorylation compatible dimers, as well as the final dimers identified.
+All scripts used to identify trans-autophosphorylation compatible dimers.
 
 ## Description of files & scripts in this repository
 
